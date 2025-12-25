@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LifeOS Lite",
+  "description": "A minimal developer-focused habit tracker and knowledge vault (second brain) with streak tracking, career growth mapping, and daily journaling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
